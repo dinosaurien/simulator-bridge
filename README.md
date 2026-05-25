@@ -40,7 +40,7 @@ cd simulator-bridge
 ```bash
 cd oran-e2sim/e2sim
 mkdir -p build
-./build_e2sim.sh 3
+./build_e2sim.sh 1
 sudo ldconfig
 cd ../../
 ```
@@ -82,9 +82,12 @@ From the root of the `simulator-bridge` repository, run:
 ---
 
 ## Deploy AI Dashboard
-
 ```bash
 cd ai-dashboard
+python3 -m venv venv
+```
+
+```bash
 ./deploy_dashboard.sh
 ```
 
